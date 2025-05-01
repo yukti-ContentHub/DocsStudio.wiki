@@ -13,6 +13,8 @@ Here comes my text. The next one is a set of steps:
 1. 
 1. 
 
+> text for a quote
+
 # Heading 1
 
 Here is my text.
