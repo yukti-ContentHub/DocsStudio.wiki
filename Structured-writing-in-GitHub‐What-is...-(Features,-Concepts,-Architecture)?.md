@@ -5,7 +5,7 @@ Here you will find the features of product X.
 Product X provides:
 1. Feature 1
 - Sub feature a
-1. Feature 2
+2. Feature 2
 ### Example
 You can use it to...
 
