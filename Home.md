@@ -1,3 +1,9 @@
+# Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My topic subtitle](#Heading-2)
+3. [#this-is-a-long-title-for-a-place-to-link](#this-is-a-long-title-for-a-place-to-link)
+
+
 # Heading 1
 
 Here is my text.
@@ -12,8 +18,14 @@ Here is my text.
 
 ![image](https://github.com/yukti-ContentHub/DocsStudio/blob/main/pexels-pixabay-68507.jpg)
 
-### Heading 3
+### This is a long title for a place to link!
 
 Welcome to the DocsStudio wiki!
 
 [yukti.contenthub@gmail.com](mailto:yukti.contenthub@gmail.com)
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=lI9-fvEsp9U">
+         <img src="https://img.youtube.com/vi/lI9-fvEsp9U/0.jpg" style="width:100%;">
+      </a>
+</div>
