@@ -10,7 +10,7 @@ Here is my text.
 
 ## Heading 2
 
-
+![image](https://github.com/yukti-ContentHub/DocsStudio/blob/main/pexels-pixabay-68507.jpg)
 
 ### Heading 3
 
